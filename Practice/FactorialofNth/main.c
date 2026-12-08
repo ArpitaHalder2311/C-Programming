@@ -10,7 +10,7 @@ int main()
       product=product*i;
       printf("The factorial of %dth is %d\n",i,product);
     }
-    //printf("%d\n",product);
+   
     
     return 0;
 
