@@ -1,20 +1,24 @@
 #include<stdio.h>
-
-int main(){
-    int a;
-    printf("Enter the number:");
-    scanf("%d",a);
-    int arr[a];
-    //printf("Enter the number:");
-    //scanf("%d",a);
-   for(int i=0;i<=a-1;i++){
-     printf("Enter the number %d:",i+1);
-     scanf("%d",&i);
-   int min=arr[0];
-   if(min>arr[i])
-    min=arr[i];
-    printf("%d",min);
-   }
-    return 0;
+#include<limits.h>
+  int main(){
+  int n;
+     printf("Enter the index num:");
+     scanf("%d",&n);
+  int arr[n];
+             for(int i=0; i<=n-1;i++){
+               printf("%d index:",i);
+               scanf("%d",&arr[i]);
+             }
+printf("Array:");
+for(int i=0; i<=n-1;i++){
+printf("%d ",arr[i]);
 }
-//3 5 1 8 4 2
+int min=INT_MAX;
+for(int i=0; i<=n-1;i++){
+    if(min>arr[i]){
+    min=arr[i];
+    }
+}
+printf("\nmin is %d",min);
+return 0;
+  }
