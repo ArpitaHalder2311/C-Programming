@@ -6,6 +6,7 @@ int main(){
     if(i%2!=0) a[i]*=2;
     else       a[i]+=10;
     }
+     printf("Changed array :");
     for(int i=0;i<=6;i++){
         printf("%d ",a[i]);
     }
