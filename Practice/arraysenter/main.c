@@ -1,16 +1,16 @@
 #include<stdio.h>
-
 int main(){
-    int a[5],i;
-    for(int i=0;i<=4;i++){
-    printf("\nEnter the element number %d:",i+1);
-    scanf("%d",&a[i]);
-    }
-    printf("The elements are:");
-    for(int i=0;i<5;i++){
-       printf("%d ",a[i]);
-    }
+    int a;
+        printf("Enter the size of array:");
+        scanf("%d",a);
+    int arr[a];
+        for(int i=0;i<=a-1;i++){
+           printf("Enter the index %d value:",i);
+           scanf("%d",&arr[i]);
+        }
+        printf("Array:");
+        for(int i=0;i<=a-1;i++){
+          printf("%d ",arr[i]);
+        }
     return 0;
 }
-
-   
